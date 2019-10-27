@@ -1,4 +1,4 @@
-Viscerion includes an optional integration for Tasker and such app to allow controlling tunnels. This is NOT a recommended feature on rooted devices since malicious apps can alter Viscerion settings.
+Viscerion includes an optional integration for Tasker and such apps to allow controlling tunnels. This is NOT a recommended feature on rooted devices since malicious apps can alter Viscerion settings.
 
 ### Setup
 
